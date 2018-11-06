@@ -37,5 +37,5 @@ cores/flannel-cni|[Forked Repository]()|
 
 
 ## Known Issues:  
-Because of the [Ingress-nginx bug #2802](https://github.com/kubernetes/ingress-nginx/issues/2802).Ingress-nginx version 0.16.2 cannot run on ARM64 platform now.  
+Because of the [Ingress-nginx bug #2802](https://github.com/kubernetes/ingress-nginx/issues/2802).Ingress-nginx version 0.16.2 cannot run on ARM64 platform.  
 You can use a lower version 0.10.2 instead until the bug is fixed.
