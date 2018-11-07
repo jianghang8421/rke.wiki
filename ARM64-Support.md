@@ -93,6 +93,7 @@ Because cores/flannel-cni is not rancher‘s repository, I fork the repo to modi
 
 ## Kubernetes 1.12 
 According to [Kubernetes image/version used](https://github.com/rancher/types/blob/master/apis/management.cattle.io/v3/k8s_defaults.go), please upgrade following images version for Kubernetes 1.12:
+
 |Image|For Kubernetes 1.12.0 |For Kubernetes 1.12.1|
 |----|----|----|
 |coreos-etcd-arm64 |v3.2.24|v3.2.24|
