@@ -1,5 +1,9 @@
 # Creating an ARM k8s cluster using RKE
 
+## Supported Version
+- Kubernetes - 1.11.3 & 1.12.0 & 1.12.1
+- CNI - Flannel
+
 ## Prepare ARM64 Version Images
 When RKE is deploying Kubernetes, there are several images that are pulled.  
 We need to replace these images with ARM64 version to deploy a ARM64 platform Kubernetes.  
@@ -28,7 +32,8 @@ The following table lists the docker images used to deploy Kubernetes through RK
 If the official already provided the ARM64 version images, we can use the ARM64 version image directly.  
 
 If the official did not provide the ARM64 version image, we need to modify the build scripts and build the ARM64 version images.  
-The following repositories need to be modified.
+
+The following repositories need to be modified and build the ARM64 images.
 
 - rancher/rke-tools
 - rancher/hyperkube
@@ -76,7 +81,6 @@ services:
 network:
     plugin: flannel
 
-
 ```
 > - ETCD ARM64 version need *ETCD_UNSUPPORTED_ARCH=arm64* to start up.
 > - Now only support Flannel CNI
@@ -84,15 +88,15 @@ network:
 ## Related Pull Request
 
 Following pull requests are created to build ARM64 images.
-- [rancher/rke-tools pull request]()
-- [rancher/hyperkube]()
-- [rancher/nginx-ingress-controller]()  
+- rancher/rke-tools - [PR](URL)
+- rancher/hyperkube - [PR](URL)
+- rancher/nginx-ingress-controller - [PR](URL)
 
 Because cores/flannel-cni is not rancher‘s repository, I fork the repo to modify it.
-- [cores/flannel-cni]()
+- cores/flannel-cni - [Repo](URL)
 
-## Kubernetes 1.12 
-According to [Kubernetes image/version used](https://github.com/rancher/types/blob/master/apis/management.cattle.io/v3/k8s_defaults.go), please upgrade following images version for Kubernetes 1.12:
+## Kubernetes 1.12.0 & 1.12.1
+According to [Kubernetes image/version used](https://github.com/rancher/types/blob/master/apis/management.cattle.io/v3/k8s_defaults.go), please upgrade following images version for Kubernetes 1.12:  
 
 |Image|For Kubernetes 1.12.0 |For Kubernetes 1.12.1|
 |----|----|----|
@@ -110,4 +114,4 @@ I used version 0.10.2 instead until the bug is fixed.
 
 #### k8s 1.12 doesn't work with flannel
 
-k8s 1.12 doesn't work with flannel now ([issue#15955](https://github.com/rancher/rancher/issues/15955)),
+k8s 1.12 doesn't work with flannel now ([issue#15955](https://github.com/rancher/rancher/issues/15955)).
