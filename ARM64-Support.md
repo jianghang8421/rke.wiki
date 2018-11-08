@@ -1,10 +1,10 @@
-# Creating an ARM k8s cluster using RKE
+# Creating an ARM64 k8s cluster using RKE
 
 ## Supported Version
 - Kubernetes - 1.11.3 & 1.12.0 & 1.12.1
 - CNI - Flannel
 
-## Prepare ARM64 Version Images
+## What to prepare for ARM64 K8S
 When RKE is deploying Kubernetes, there are several images that are pulled.  
 We need to replace these images with ARM64 version to deploy ARM64 platform Kubernetes.  
 The following table lists the docker images used to deploy Kubernetes through RKE.
@@ -85,17 +85,35 @@ network:
 > - ETCD ARM64 version need *ETCD_UNSUPPORTED_ARCH=arm64* to start up.
 > - Now only support Flannel CNI
 
-## Related Pull Request
+## Pull requests & Preparing Images
 
 Following pull requests are created to build ARM64 images.
 - rancher/rke-tools - [PR](URL)
 - rancher/hyperkube - [PR](URL)
 - rancher/nginx-ingress-controller - [PR](URL)
 
-Because cores/flannel-cni is not rancher‘s repository, I transferred this repository to rancher.
+Because cores/flannel-cni is not rancher‘s repository, I need to transfer this repository to rancher.
 - cores/flannel-cni - [Repo](URL)
 
-## Kubernetes 1.12.0 & 1.12.1
+After all the PRs are merged and the flannel-cni repository trasfferred. I will build all docker images and push them to rancher's DockerHub. So I need the push permissions to following DockerHub repositories.
+- rancher/rke-tools
+- rancher/hyperkube
+- rancher/nginx-ingress-controller
+- rancher/coreos-etcd
+- rancher/coreos-flannel
+- rancher/nginx-ingress-controller-defaultbackend
+- rancher/coreos-flannel-cni
+
+Following DockerHub repos need to be created and authorize me to push image.
+- rancher/k8s-dns-dnsmasq-nanny-arm64
+- rancher/k8s-dns-kube-dns-arm64
+- rancher/k8s-dns-sidecar-arm64
+- rancher/metrics-server-arm64
+- rancher/cluster-proportional-autoscaler-arm64
+- rancher/pause-arm64
+- rancher/metrics-server-arm64
+
+## Deploy Kubernetes 1.12.0 & 1.12.1
 According to [Kubernetes image/version used](https://github.com/rancher/types/blob/master/apis/management.cattle.io/v3/k8s_defaults.go), please upgrade following images version for Kubernetes 1.12:  
 
 |Image|For Kubernetes 1.12.0 |For Kubernetes 1.12.1|
