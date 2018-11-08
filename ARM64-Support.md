@@ -92,7 +92,7 @@ Following pull requests are created to build ARM64 images.
 - rancher/hyperkube - [PR](URL)
 - rancher/nginx-ingress-controller - [PR](URL)
 
-Because cores/flannel-cni is not rancher‘s repository, I fork the repo to modify it.
+Because cores/flannel-cni is not rancher‘s repository, I transferred this repository to rancher.
 - cores/flannel-cni - [Repo](URL)
 
 ## Kubernetes 1.12.0 & 1.12.1
