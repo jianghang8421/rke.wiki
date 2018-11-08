@@ -6,7 +6,7 @@
 
 ## Prepare ARM64 Version Images
 When RKE is deploying Kubernetes, there are several images that are pulled.  
-We need to replace these images with ARM64 version to deploy a ARM64 platform Kubernetes.  
+We need to replace these images with ARM64 version to deploy ARM64 platform Kubernetes.  
 The following table lists the docker images used to deploy Kubernetes through RKE.
 
 > Note：  
@@ -109,7 +109,7 @@ According to [Kubernetes image/version used](https://github.com/rancher/types/bl
 
 ## Known Issues: 
 #### Ingress-nginx 0.16.2 can not run on arm64
-According to the [issue#2802](https://github.com/kubernetes/ingress-nginx/issues/2802).Ingress-nginx version 0.16.2 cannot run on ARM64 platform now.  
+According to [issue#2802](https://github.com/kubernetes/ingress-nginx/issues/2802).Ingress-nginx version 0.16.2 cannot run on ARM64 platform now.  
 I used version 0.10.2 instead until the bug is fixed.
 
 #### k8s 1.12 doesn't work with flannel
