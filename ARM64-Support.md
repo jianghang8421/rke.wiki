@@ -111,7 +111,6 @@ Following DockerHub repos need to be created and authorize me to push image.
 - rancher/metrics-server-arm64
 - rancher/cluster-proportional-autoscaler-arm64
 - rancher/pause-arm64
-- rancher/metrics-server-arm64
 
 My DokcerHub ID is **jianghang8421** and my Email is **hang.jiang@rancher.com**.
 
