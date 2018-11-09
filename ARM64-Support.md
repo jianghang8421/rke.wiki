@@ -88,7 +88,7 @@ network:
 ## Pull requests & Preparing Images
 
 Following pull requests are created to build ARM64 images.
-- rancher/rke-tools - [PR](URL)
+- rancher/rke-tools - [PR](https://github.com/rancher/rke-tools/pull/29)
 - rancher/hyperkube - [PR](URL)
 - rancher/nginx-ingress-controller - [PR](URL)
 
