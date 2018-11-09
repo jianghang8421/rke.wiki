@@ -95,7 +95,7 @@ Following pull requests are created to build ARM64 images.
 Because cores/flannel-cni is not rancher‘s repository, I need to transfer this repository to rancher.
 - cores/flannel-cni - [Repo](URL)
 
-After all the PRs are merged and the flannel-cni repository trasfferred. I will build all docker images and push them to rancher's DockerHub. So I need the push permissions to following DockerHub repositories.
+After all PRs are merged and the flannel-cni repository transferred. I will build all docker images and push them to rancher's DockerHub. So I need the push permissions to the following DockerHub repositories.
 - rancher/rke-tools
 - rancher/hyperkube
 - rancher/nginx-ingress-controller
@@ -112,6 +112,8 @@ Following DockerHub repos need to be created and authorize me to push image.
 - rancher/cluster-proportional-autoscaler-arm64
 - rancher/pause-arm64
 - rancher/metrics-server-arm64
+
+My DokcerHub ID is **jianghang8421** and my Email is **hang.jiang@rancher.com**.
 
 ## Deploy Kubernetes 1.12.0 & 1.12.1
 According to [Kubernetes image/version used](https://github.com/rancher/types/blob/master/apis/management.cattle.io/v3/k8s_defaults.go), please upgrade following images version for Kubernetes 1.12:  
