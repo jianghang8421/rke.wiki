@@ -88,9 +88,9 @@ network:
 ## Pull requests & Preparing Images
 
 Following pull requests are created to build ARM64 images.
-- rancher/rke-tools - [PR](https://github.com/rancher/rke-tools/pull/29)
-- rancher/hyperkube - [PR](https://github.com/rancher/hyperkube/pull/9)[PR](https://github.com/rancher/hyperkube/pull/10)
-- rancher/nginx-ingress-controller - [PR](https://github.com/rancher/ingress-nginx/pull/13)
+- rancher/rke-tools - [Add arm64 image build support](https://github.com/rancher/rke-tools/pull/29)
+- rancher/hyperkube - [Add v1.11 ARM64 image build support](https://github.com/rancher/hyperkube/pull/9)  [Add v1.12 ARM64 image build support](https://github.com/rancher/hyperkube/pull/10)
+- rancher/nginx-ingress-controller - [Add v0.10.2 ARM64 image build support](https://github.com/rancher/ingress-nginx/pull/13)
 
 Because cores/flannel-cni is not rancher‘s repository, I need to transfer this repository to rancher.
 - cores/flannel-cni - [jianghang8421/flannel-cni](https://github.com/jianghang8421/flannel-cni)
