@@ -1,7 +1,7 @@
 # Creating an ARM64 k8s cluster using RKE
 
 ## Supported Version
-- Kubernetes - 1.11.3 & 1.12.0 & 1.12.1
+- Kubernetes - 1.11.6 & 1.12.4 & 1.12.5
 - CNI - Flannel
 
 ## What to prepare for ARM64 K8S
@@ -10,7 +10,7 @@ We need to replace these images with ARM64 version to deploy ARM64 platform Kube
 The following table lists the docker images used to deploy Kubernetes through RKE.
 
 > Note：  
-> Kubernetes version is **1.11.3**  
+> Kubernetes version is **1.11.6**  
 > CNI plugin using **Flannel**
 
 |Docker Image|Tag|Is ARM64 Image Provided|ARM64 Image|
@@ -125,12 +125,3 @@ According to [Kubernetes image/version used](https://github.com/rancher/types/bl
 |k8s-dns-dnsmasq-nanny-arm64 |1.14.13|1.14.13|
 |k8s-dns-sidecar-arm64 |1.14.13|1.14.13|
 |metrics-server-arm64|v0.3.1|v0.3.1|
-
-## Known Issues: 
-#### Ingress-nginx 0.16.2 can not run on arm64
-According to [issue#2802](https://github.com/kubernetes/ingress-nginx/issues/2802).Ingress-nginx version 0.16.2 cannot run on ARM64 platform now.  
-I used version 0.10.2 instead until the bug is fixed.
-
-#### k8s 1.12 doesn't work with flannel
-
-k8s 1.12 doesn't work with flannel now ([issue#15955](https://github.com/rancher/rancher/issues/15955)).
