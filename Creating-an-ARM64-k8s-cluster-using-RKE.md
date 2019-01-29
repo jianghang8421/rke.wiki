@@ -36,7 +36,7 @@ For example, the v1.11.6 version used following images.
 		}
 ```
 
-Now the images are still using my own test images. We need to merge all related repo's PR and publish the images to rancher official docker hub, then modify the system images tag to the official images.
+**Now the images are still using my own test images. We need to merge all related repo's PR and publish the images to rancher official docker hub, then modify the system images tag to the official images.**
 
 ## Related PRs
 - [rancher/rke-tools](https://github.com/rancher/rke-tools/pull/33)
